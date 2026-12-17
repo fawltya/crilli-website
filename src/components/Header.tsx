@@ -17,7 +17,6 @@ export default function Header() {
 
   const navigationLinks = [
     { href: '/', label: 'Home' },
-    { href: '/#merch', label: 'Merch' },
     { href: '/previous-events', label: 'Previous Events' },
   ]
 

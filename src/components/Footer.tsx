@@ -17,8 +17,6 @@ export default function Footer({
   showSubscriptionForm = true,
   navigationLinks = [
     { href: '/#events', label: 'Events' },
-    { href: '/#merch', label: 'Merch' },
-    { href: '/#podcasts', label: 'Podcasts' },
   ],
 }: FooterProps) {
   return (
@@ -82,7 +80,7 @@ export default function Footer({
                 href="https://www.soundcloud.com/Crillidnb"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Listen to Crilli Podcasts on SoundCloud"
+                aria-label="Crilli on SoundCloud"
               >
                 <IconWrapper iconName="SoundcloudLogo" size={22} weight="light" />
               </Link>

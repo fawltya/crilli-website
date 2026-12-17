@@ -7,7 +7,7 @@ import { buildMediaSrc, formatPriceInGBP } from '@/lib/utils'
 import CornerBorder from '@/components/ui/cornerBorder'
 export const metadata = {
   title: 'Shop - Crilli',
-  description: 'Browse our collection of merchandise',
+  description: 'Browse the Crilli shop',
 }
 
 export const dynamic = 'force-dynamic'
